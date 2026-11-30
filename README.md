@@ -1,6 +1,6 @@
 # 💚 Support the free tools
 
-The tools are free and open source. If they help your nonprofit, you can say thanks with a small gift. It is never needed.
+The tools are free and open source. If they help your nonprofit, you can say thanks with a gift. It is never needed.
 
 ## Pay by UPI (India)
 
