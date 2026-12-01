@@ -8,10 +8,16 @@ Impact Connect is run by Santosh as a sole proprietorship. It is not a charity o
 
 ## Pay by UPI (India)
 
-| | |
+<img src="https://raw.githubusercontent.com/silasantosh/support/main/images/upi-qr.png" width="220" alt="UPI QR code">
+
+Scan with any UPI app (GPay, PhonePe, Paytm, BHIM), or:
+
+**[Tap to pay by UPI](upi://pay?pa=santu1245@icici&pn=Santosh&cu=INR)**
+
+| What | Value |
 |---|---|
 | UPI ID | `santu1245@icici` |
-| How | Open any UPI app (GPay, PhonePe, Paytm, BHIM), choose **Pay to UPI ID**, paste the ID |
+| Or paste it | Open any UPI app, choose **Pay to UPI ID**, paste the ID |
 
 Your UPI app shows the payee name before you pay. Check it, then send any amount.
 
